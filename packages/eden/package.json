@@ -1,0 +1,27 @@
+{
+  "name": "@repo/eden",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "check-types": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@elysiajs/eden": "^1.4.0",
+    "api": "workspace:*"
+  },
+  "peerDependencies": {
+    "elysia": "^1.4.0"
+  },
+  "devDependencies": {
+    "@repo/eslint-config": "workspace:*",
+    "@repo/typescript-config": "workspace:*",
+    "elysia": "1.4.28",
+    "typescript": "^6.0.3"
+  }
+}

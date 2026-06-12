@@ -1,0 +1,26 @@
+[
+  {
+    "id": "3f5d8c0a-1f6d-4b7e-91bc-8f3f4b7d2101",
+    "title": "Setup plain template",
+    "description": "Remove infrastructure-specific integrations and keep the project minimal.",
+    "completed": true,
+    "createdAt": "2026-04-24T08:00:00.000Z",
+    "updatedAt": "2026-04-24T08:30:00.000Z"
+  },
+  {
+    "id": "8b2a1c67-7f42-4ef8-b4d5-2f0e2c3a9002",
+    "title": "Create todo CRUD example",
+    "description": "Provide commands and queries for create, read, update, and delete.",
+    "completed": false,
+    "createdAt": "2026-04-24T09:00:00.000Z",
+    "updatedAt": "2026-04-24T09:00:00.000Z"
+  },
+  {
+    "id": "cb2b18d3-5f5b-40d2-90dc-7d6d7f44a003",
+    "title": "Write API documentation",
+    "description": "Verify Swagger shows the Todo example routes clearly.",
+    "completed": false,
+    "createdAt": "2026-04-24T10:15:00.000Z",
+    "updatedAt": "2026-04-24T10:15:00.000Z"
+  }
+]

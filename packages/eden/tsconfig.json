@@ -1,0 +1,9 @@
+{
+  "extends": "@repo/typescript-config/package-dom.json",
+  "compilerOptions": {
+    "paths": {
+      "@/*": ["../../apps/api/src/*"]
+    }
+  },
+  "include": ["src/**/*.ts"]
+}

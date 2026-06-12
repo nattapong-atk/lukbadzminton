@@ -1,0 +1,24 @@
+{
+  "name": "@repo/primevue-volt",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./*": "./src/*",
+    "./types": "./src/types.ts"
+  },
+  "dependencies": {
+    "@primevue/forms": "^4.5.5",
+    "primevue": "^4.5.5",
+    "tailwind-merge": "^3.5.0",
+    "tailwindcss-primeui": "^0.6.1"
+  },
+  "peerDependencies": {
+    "vue": "^3.5.34"
+  },
+  "devDependencies": {
+    "@repo/eslint-config": "workspace:*",
+    "@repo/typescript-config": "workspace:*"
+  }
+}

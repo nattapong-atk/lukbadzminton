@@ -1,0 +1,5 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "display": "Vue Package",
+  "extends": ["@vue/tsconfig/tsconfig.dom.json", "./base.json"]
+}

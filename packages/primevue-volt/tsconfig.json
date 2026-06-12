@@ -1,0 +1,4 @@
+{
+  "extends": "@repo/typescript-config/vue-package.json",
+  "include": ["src/**/*.ts", "src/**/*.vue"]
+}

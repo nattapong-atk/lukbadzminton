@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "skills": {
+    "better-auth-best-practices": {
+      "source": "better-auth/skills",
+      "sourceType": "github",
+      "skillPath": "better-auth/best-practices/SKILL.md",
+      "computedHash": "a4c830509e85557b59339d8d93a4e243e9e59c686e7678854d39230e12c2a6dc"
+    },
+    "better-auth-security-best-practices": {
+      "source": "better-auth/skills",
+      "sourceType": "github",
+      "skillPath": "security/SKILL.md",
+      "computedHash": "5717187bba9c22030c7174c74012f01c359f21e2ce87e0eb80e24244d8b8c915"
+    },
+    "create-auth-skill": {
+      "source": "better-auth/skills",
+      "sourceType": "github",
+      "skillPath": "better-auth/create-auth/SKILL.md",
+      "computedHash": "31c027d02dbf1faa37f58191f574b9443143042fb2b684fe32df53ab0270487c"
+    },
+    "elysiajs": {
+      "source": "elysiajs/skills",
+      "sourceType": "github",
+      "skillPath": "elysia/SKILL.md",
+      "computedHash": "55268e69a2c766ed67e56a0db57544f60cc52dba0c7f024a974baf965e525e1b"
+    },
+    "line-liff": {
+      "source": "abgne/line-dev",
+      "sourceType": "github",
+      "skillPath": "skills/line-liff/SKILL.md",
+      "computedHash": "9700783697e210a83a235ef316a3a3734a6e32930e40b68543cde942106a6d7d"
+    },
+    "line-login": {
+      "source": "abgne/line-dev",
+      "sourceType": "github",
+      "skillPath": "skills/line-login/SKILL.md",
+      "computedHash": "bd6f6cfb3d73ae980ab09a46428abb6c4aa0310e9ff5d028d0d6ac6b5510ae35"
+    },
+    "messaging-api": {
+      "source": "abgne/line-dev",
+      "sourceType": "github",
+      "skillPath": "skills/messaging-api/SKILL.md",
+      "computedHash": "64524be8fec5857de20be03caa1b27a966f1445eb242eb71cae72225c037ed3d"
+    },
+    "turborepo": {
+      "source": "vercel/turborepo",
+      "sourceType": "github",
+      "skillPath": "skills/turborepo/SKILL.md",
+      "computedHash": "6a23ee82918e35f8848b6fc2ccbea699d740a30fee65f288201adb4e98bf3827"
+    }
+  }
+}
