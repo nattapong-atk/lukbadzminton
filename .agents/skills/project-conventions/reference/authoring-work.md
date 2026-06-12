@@ -4,11 +4,11 @@ How to turn a feature idea into buildable work for this repo. This is a *method*
 
 ## The shape
 
-- **Roadmap = GitHub milestones.** A milestone groups the issues for one coherent capability.
-- **Work item = a GitHub issue**, authored with the installed skills: `/to-prd` (capture the spec
-  from context) → `/to-issues` (break the PRD into independently-grabbable issues). Tracker details
-  and the `gh` workflow live in `docs/agents/issue-tracker.md`; triage labels in
-  `docs/agents/triage-labels.md`.
+- **Roadmap = `milestone` frontmatter.** A milestone groups the issues for one coherent capability.
+- **Work item = a local issue file** under `docs/issues/`, authored with the installed skills:
+  `/to-prd` (capture the spec from context) → `/to-issues` (break the PRD into
+  independently-grabbable issues). Tracker details and the file format live in
+  `docs/agents/issue-tracker.md`; triage labels in `docs/agents/triage-labels.md`.
 - **Slice = a vertical tracer bullet**, not a horizontal layer. One issue should cut top-to-bottom:
   an `apps/api` module verb **and** the `apps/web` page/route/Eden call that exercises it — so the
   slice is demoable on its own. Avoid "build all api, then all web" issues.

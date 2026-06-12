@@ -106,7 +106,7 @@ if (error) {
 
 ### Issue tracker
 
-Issues live on GitHub at `nattapong-atk/lukbadzminton` via the `gh` CLI. See `docs/agents/issue-tracker.md`.
+Issues live as local markdown files under `docs/issues/`. See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 
