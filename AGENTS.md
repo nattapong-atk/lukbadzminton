@@ -4,6 +4,15 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 > `CLAUDE.md` is a symlink to `AGENTS.md`. Edit `AGENTS.md`; both stay in sync.
 
+## What this is
+
+**Lukbadzminton** — a LINE-first casual badminton group manager (ก๊วนแบด): a bot in a LINE group
++ LIFF pages + LINE Login. Two product pillars: a persistent per-Club Elo **Rank** and a smart
+**queue/rotation** system; expenses/settlement adapted from CourtFair. The product spec lives in
+`docs/requirements/00-…11-*.en.md` (`.en.md` canonical, `.th.md` translations — Thai is generated
+via translation, never hand-written). Platform decision: ADR-0003 (LINE-first, no standalone web
+product).
+
 ## Project conventions skill
 
 This file is the orientation. **Detailed conventions live in the `project-conventions` skill** —
@@ -67,6 +76,19 @@ cd apps/api && bun test src/path/to/file.spec.ts           # single api test fil
   - `@repo/eslint-config/vue` — base + `eslint-plugin-vue` flat/recommended + Vue-strict TS rules (`explicit-function-return-type`, `typedef`, `explicit-module-boundary-types`) + Vue stylistic conventions. Used by `apps/web`.
 - `packages/typescript-config` — Five presets: `base.json` (strict common flags), `vue-app.json` (extends `@vue/tsconfig/tsconfig.dom.json` + base, for `apps/web/tsconfig.app.json`), `vue-node.json` (Vite config flavour, for `apps/web/tsconfig.node.json`), `vue-package.json` (Vue libraries, e.g. `packages/primevue-volt`), `bun.json` (bun-types, ES2022 module, for `apps/api/tsconfig.json`), `package-dom.json` (framework-agnostic browser packages with DOM lib, e.g. `packages/eden`).
 - `turbo.json` — `build` outputs `dist/**`. `dev` is `cache: false, persistent: true`. `lint:fix` is `cache: false`. `test` depends on `^build` so package builds run first.
+- **Target shape of the real app** (pre-implementation): `docs/maps/api-side-map.md` — every api endpoint one line per route under the global `/api/v1` prefix, module by module; `docs/maps/frontend-side-map.md` — pages/views, the 4-route plan (`/sessions/:code` is one page that switches its view on the Session status, so LINE deep links stay stable), stores/composables. MVP work items: `docs/issues/0001-0030`.
+
+## Prototype (`apps/web/src/pages/prototype/`)
+
+Throwaway but **the product's design source of truth** — a full frontend flow (sessions → create →
+roster → prepare → play-console → scoreboard → settlement → rank) backed by `FlowStore.ts` (Pinia,
+in-memory, sessionStorage-persisted), routed dev-only via `Prototype.router.ts`. Real pages
+graduate from it (layout + components), then swap FlowStore for Eden calls.
+
+- **Do not modify the prototype without asking the user first.**
+- `play-console/NOTES.md` logs the round-by-round verdicts **and the spec-divergence audit** —
+  four shortcuts the real implementation must NOT copy (Play Streak aliased to Rotation, missing
+  skip-guard, ticking wait clock, name-only debt block).
 
 ## Pre-commit
 
@@ -114,4 +136,7 @@ Default canonical vocabulary (`needs-triage`, `needs-info`, `ready-for-agent`, `
 
 ### Domain docs
 
-Single-context layout: `CONTEXT.md` + `docs/adr/` at the repo root. See `docs/agents/domain.md`.
+Single-context layout: `CONTEXT.md` (glossary — use its terms in issues/tests/code) + `docs/adr/`
+at the repo root. See `docs/agents/domain.md`. Requirements: `docs/requirements/` (12 modules,
+MUST/SHOULD/MAY, `.en.md` canonical). Requirement changes go through `/grill-with-docs`, which
+updates `CONTEXT.md` and the en→th requirement pair inline.
