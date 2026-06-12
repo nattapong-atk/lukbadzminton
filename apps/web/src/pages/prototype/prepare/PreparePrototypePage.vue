@@ -31,7 +31,7 @@
         <div class="flex flex-col gap-5">
           <div class="flex flex-col gap-1.5">
             <label class="text-sm font-medium">รูปแบบ</label>
-            <Selectbutton
+            <SelectButton
               v-model="session.config.format"
               :allow-empty="false"
               :options="['2v2', '1v1']" />
@@ -40,7 +40,7 @@
 
           <div class="flex flex-col gap-1.5">
             <label class="text-sm font-medium">โหมดหมุนสนาม (ล็อกหลังเริ่ม)</label>
-            <Selectbutton
+            <SelectButton
               v-model="session.config.rotationMode"
               :allow-empty="false"
               :option-label="rotationLabel"
@@ -64,7 +64,7 @@
 
           <div class="flex flex-col gap-1.5">
             <label class="text-sm font-medium">ลำดับคิว (เปลี่ยนกลางคันได้)</label>
-            <Selectbutton
+            <SelectButton
               v-model="session.config.queueOrder"
               :allow-empty="false"
               :option-label="queueLabel"
@@ -81,7 +81,7 @@
                 ถ่วงทีมจาก Class/Rating ในหน้าต่างคิวถัดไป
               </p>
             </div>
-            <Toggleswitch
+            <ToggleSwitch
               v-model="session.config.skillBalanced"
               :disabled="session.config.format === '1v1'" />
           </div>
@@ -95,7 +95,7 @@
                 ใช้เป็น tiebreak สุดท้าย ไม่ทับคิว
               </p>
             </div>
-            <Toggleswitch v-model="session.config.avoidRepeat" />
+            <ToggleSwitch v-model="session.config.avoidRepeat" />
           </div>
 
           <div class="flex flex-col gap-1.5">

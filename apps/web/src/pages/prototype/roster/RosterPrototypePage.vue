@@ -135,7 +135,7 @@
           v-for="(draft, index) in draftGuests"
           :key="index"
           class="flex items-center gap-2">
-          <Inputtext
+          <InputText
             v-model="draft.name"
             class="flex-1"
             placeholder="ชื่อ"

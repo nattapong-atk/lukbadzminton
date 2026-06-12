@@ -39,7 +39,7 @@
       class="lg:hidden"
       value="courts"
       scrollable>
-      <Tablist>
+      <TabList>
         <Tab value="courts">
           สนาม
         </Tab>
@@ -49,9 +49,9 @@
         <Tab value="stats">
           Scoreboard
         </Tab>
-      </Tablist>
-      <Tabpanels class="!px-1 !pb-2 sm:!px-[1.125rem] sm:!pb-[1.125rem]">
-        <Tabpanel value="courts">
+      </TabList>
+      <TabPanels class="!px-1 !pb-2 sm:!px-[1.125rem] sm:!pb-[1.125rem]">
+        <TabPanel value="courts">
           <div class="flex flex-col gap-3 pt-3">
             <CourtCard
               v-for="court in courtViews"
@@ -71,12 +71,12 @@
               size="small"
               @click="onAddCourt()" />
           </div>
-        </Tabpanel>
-        <Tabpanel value="queue">
+        </TabPanel>
+        <TabPanel value="queue">
           <div class="pt-3">
             <div class="mb-2 flex items-center gap-2">
               <span class="text-xs text-surface-400">ลำดับคิว:</span>
-              <Selectbutton
+              <SelectButton
                 v-model="session.config.queueOrder"
                 :allow-empty="false"
                 :options="queueOrderOptions"
@@ -93,13 +93,13 @@
               @pause="pauseInQueue($event)"
               @resume="resumeFromAway($event)" />
           </div>
-        </Tabpanel>
-        <Tabpanel value="stats">
+        </TabPanel>
+        <TabPanel value="stats">
           <div class="pt-3">
             <StatsCard :players="activePlayers" />
           </div>
-        </Tabpanel>
-      </Tabpanels>
+        </TabPanel>
+      </TabPanels>
     </Tabs>
 
     <!-- ipad/desktop: columns -->
@@ -135,7 +135,7 @@
           </h2>
           <div class="flex items-center gap-1.5">
             <span class="text-xs text-surface-400">ลำดับ:</span>
-            <Selectbutton
+            <SelectButton
               v-model="session.config.queueOrder"
               :allow-empty="false"
               :options="queueOrderOptions"
@@ -173,7 +173,7 @@
       modal
       @update:visible="latecomerOpen = $event">
       <div class="flex flex-col gap-3">
-        <Selectbutton
+        <SelectButton
           v-model="latecomerSource"
           :allow-empty="false"
           :options="sourceOptions"
@@ -184,7 +184,7 @@
           v-if="latecomerSource === 'signed'"
           class="flex flex-col gap-1.5">
           <label class="text-sm font-medium">คนที่ลงชื่อไว้แต่ยังไม่เช็คอิน (เลือกได้หลายคน)</label>
-          <Multiselect
+          <MultiSelect
             v-model="latecomerSignedIds"
             :max-selected-labels="3"
             :option-label="signedLabel"
@@ -218,7 +218,7 @@
         <div
           v-else
           class="flex gap-2">
-          <Inputtext
+          <InputText
             v-model="latecomerName"
             class="flex-1"
             placeholder="ชื่อ (คนนอก ไม่มี LINE ในกลุ่ม)" />
@@ -231,7 +231,7 @@
 
         <div class="flex flex-col gap-1.5">
           <label class="text-sm font-medium">คิวเริ่มต้น</label>
-          <Selectbutton
+          <SelectButton
             v-model="latecomerCatchUp"
             :allow-empty="false"
             :options="seedOptions"

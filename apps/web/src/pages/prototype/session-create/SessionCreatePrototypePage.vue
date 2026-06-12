@@ -28,7 +28,7 @@
             class="flex flex-col gap-1"
             name="date">
             <label class="text-sm font-medium">วันที่ตี</label>
-            <Datepicker
+            <DatePicker
               :min-date="new Date()"
               date-format="dd/mm/yy"
               fluid
@@ -44,7 +44,7 @@
               class="flex flex-col gap-1"
               name="startTime">
               <label class="text-sm font-medium">เริ่ม</label>
-              <Datepicker
+              <DatePicker
                 hour-format="24"
                 fluid
                 time-only />
@@ -57,7 +57,7 @@
               class="flex flex-col gap-1"
               name="endTime">
               <label class="text-sm font-medium">เลิก</label>
-              <Datepicker
+              <DatePicker
                 hour-format="24"
                 fluid
                 time-only />
@@ -72,7 +72,7 @@
             class="flex flex-col gap-1"
             name="place">
             <label class="text-sm font-medium">สถานที่</label>
-            <Inputtext
+            <InputText
               placeholder="เช่น สนามแบดลาดพร้าว 71"
               fluid />
             <small
@@ -98,7 +98,7 @@
             <FormField
               class="flex items-center gap-2 pb-2"
               name="booked">
-              <Toggleswitch input-id="booked" />
+              <ToggleSwitch input-id="booked" />
               <label
                 class="text-sm"
                 for="booked">จองสนามแล้ว</label>

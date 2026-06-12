@@ -27,14 +27,14 @@
       v-model:value="filter"
       class="mb-3"
       scrollable>
-      <Tablist>
+      <TabList>
         <Tab
           v-for="option in filterOptions"
           :key="option.value"
           :value="option.value">
           {{ option.label }} ({{ countOf(option.value) }})
         </Tab>
-      </Tablist>
+      </TabList>
     </Tabs>
 
     <div class="flex flex-col gap-3">

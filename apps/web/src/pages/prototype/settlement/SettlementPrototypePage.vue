@@ -79,17 +79,17 @@
         v-if="isManager"
         value="money"
         scrollable>
-        <Tablist>
+        <TabList>
           <Tab value="money">
             ค่าใช้จ่าย
           </Tab>
           <Tab value="log">
             Log ({{ pendingLogs }} รอตรวจ)
           </Tab>
-        </Tablist>
-        <Tabpanels class="!px-1 !pb-2 sm:!px-[1.125rem] sm:!pb-[1.125rem]">
+        </TabList>
+        <TabPanels class="!px-1 !pb-2 sm:!px-[1.125rem] sm:!pb-[1.125rem]">
           <!-- tab: expenses as table after confirm, edit toggle for host/admin -->
-          <Tabpanel value="money">
+          <TabPanel value="money">
             <div class="flex flex-col gap-4 pt-3">
               <template v-if="!editExpenses">
                 <ExpenseSummaryTable :code="session.code" />
@@ -108,10 +108,10 @@
                   @click="editExpenses = false" />
               </template>
             </div>
-          </Tabpanel>
+          </TabPanel>
 
           <!-- tab: logs + per-person check -->
-          <Tabpanel value="log">
+          <TabPanel value="log">
             <div class="flex flex-col gap-2 pt-3">
               <div
                 v-if="session.paymentLogs.length > 0"
@@ -250,8 +250,8 @@
                 ✅ ปิดยอดแล้ว — push "ขอบคุณทุกคน" เข้ากลุ่ม (mock)
               </p>
             </div>
-          </Tabpanel>
-        </Tabpanels>
+          </TabPanel>
+        </TabPanels>
       </Tabs>
 
       <!-- plain User: QR + own amount + paid list -->
@@ -346,7 +346,7 @@
         </p>
         <div class="flex flex-col gap-1.5">
           <label class="text-sm font-medium">จ่ายให้ใครบ้าง (ยอดค้าง)</label>
-          <Multiselect
+          <MultiSelect
             v-model="payCoverIds"
             :max-selected-labels="3"
             :option-label="coverLabel"

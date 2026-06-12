@@ -12,7 +12,7 @@
           size="small" />
         <span class="flex items-center rounded-e-md border border-s-0 border-surface-300 bg-surface-100 px-2 text-sm text-surface-500">฿</span>
       </div>
-      <Selectbutton
+      <SelectButton
         v-model="session.courtFeeSplit"
         :allow-empty="false"
         :options="splitOptions"
@@ -73,7 +73,7 @@
         label="+ เพิ่มแถวลูกแบด"
         size="small"
         @click="session.shuttles.push({ count: 0, pricePer: 30 })" />
-      <Selectbutton
+      <SelectButton
         v-model="session.shuttleSplit"
         :allow-empty="false"
         :options="splitOptions"
@@ -89,7 +89,7 @@
         :key="index"
         class="flex flex-col gap-1.5 rounded-lg border border-surface-100 p-2">
         <div class="flex items-center gap-2">
-          <Inputtext
+          <InputText
             v-model="item.name"
             class="min-w-0 flex-1"
             placeholder="เช่น ค่าน้ำ"
@@ -105,7 +105,7 @@
           </div>
         </div>
         <div class="flex items-center gap-2">
-          <Multiselect
+          <MultiSelect
             v-model="item.playerIds"
             :max-selected-labels="2"
             :options="players"
@@ -130,7 +130,7 @@
 
     <div class="flex flex-col gap-1.5 border-t border-surface-100 pt-3">
       <label class="text-sm font-medium">PromptPay ของ Host</label>
-      <Inputtext
+      <InputText
         v-model="session.promptPay"
         placeholder="เบอร์/เลข PromptPay เช่น 081-234-5678"
         size="small" />
