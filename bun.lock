@@ -35,6 +35,7 @@
       "name": "web",
       "version": "0.0.0",
       "dependencies": {
+        "@primevue/forms": "^4.5.5",
         "@repo/eden": "workspace:*",
         "@repo/primevue-volt": "workspace:*",
         "@tailwindcss/vite": "^4.2.4",
@@ -45,6 +46,7 @@
         "tailwindcss": "^4.2.4",
         "vue": "^3.5.34",
         "vue-router": "^5.0.6",
+        "zod": "^4.4.3",
       },
       "devDependencies": {
         "@iconify/vue": "^5.0.1",
@@ -97,6 +99,7 @@
       "version": "0.0.0",
       "dependencies": {
         "@primevue/forms": "^4.5.5",
+        "@primevue/icons": "^4.5.5",
         "primevue": "^4.5.5",
         "tailwind-merge": "^3.5.0",
         "tailwindcss-primeui": "^0.6.1",
@@ -899,6 +902,8 @@
     "yaml": ["yaml@2.9.0", "", { "bin": { "yaml": "bin.mjs" } }, "sha512-2AvhNX3mb8zd6Zy7INTtSpl1F15HW6Wnqj0srWlkKLcpYl/gMIMJiyuGq2KeI2YFxUPjdlB+3Lc10seMLtL4cA=="],
 
     "yocto-queue": ["yocto-queue@0.1.0", "", {}, "sha512-rVksvsnNCdJ/ohGc6xgPwyN8eheCxsiLM8mxuE/t/mOVqJewPuO1miLpTHQiRgTKCLexL4MeAFVagts7HmNZ2Q=="],
+
+    "zod": ["zod@4.4.3", "", {}, "sha512-ytENFjIJFl2UwYglde2jchW2Hwm4GJFLDiSXWdTrJQBIN9Fcyp7n4DhxJEiWNAJMV1/BqWfW/kkg71UDcHJyTQ=="],
 
     "@babel/generator/@babel/parser": ["@babel/parser@8.0.0-rc.6", "", { "dependencies": { "@babel/types": "^8.0.0-rc.6" }, "bin": "./bin/babel-parser.js" }, "sha512-rOS8IpdO7mQELkTPlCsTgPejO0bFuZdEDCGQJouYbYf9e1FLTym7Fei2pEjq8q7MWbX0ravcd7QQYKs1TxOuog=="],
 

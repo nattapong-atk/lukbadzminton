@@ -6,6 +6,8 @@ import { createRouter, createWebHistory } from 'vue-router'
 
 // import AuthRouter from './modules/Auth.router'
 
+import PrototypeRouter from './modules/Prototype.router'
+
 export interface IRouteRedirect {
   name: string
 }
@@ -18,6 +20,9 @@ const routes: RouteRecordRaw[] = [
   }
   // AuthRouter
 ]
+
+// PROTOTYPE — dev-only throwaway routes
+if (import.meta.env.DEV) routes.push(...PrototypeRouter)
 
 const router: Router = createRouter({
   history: createWebHistory(),

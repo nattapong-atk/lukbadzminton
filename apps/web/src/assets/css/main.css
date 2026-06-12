@@ -1,2 +1,5 @@
 @import "tailwindcss";
 @import "@repo/primevue-volt/preset.css";
+
+/* dark mode is opt-in via .app-dark on <html> — never set, so the app is always light */
+@custom-variant dark (&:where(.app-dark, .app-dark *));
